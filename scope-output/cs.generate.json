@@ -1,0 +1,67 @@
+{
+  "ok": true,
+  "command": "generate",
+  "scope": "cs",
+  "packagePath": "/workspace/scope-output/cs.package.json",
+  "recordPath": "/workspace/scope-output/cs.record.json",
+  "packageId": "DP-cs-c9700675a92d",
+  "packageDigest": "ca7ac3c8a26c9be16423152b4dee2e13be6d222926355c30e92c7de22470e23c",
+  "sources": 5,
+  "items": 2,
+  "evidenceRefs": 5,
+  "conclusions": [
+    {
+      "conclusionId": "C-SHEN-MAT",
+      "status": "verifiable",
+      "evidence": [
+        "E-01",
+        "E-03",
+        "E-04"
+      ],
+      "blockedReason": null
+    },
+    {
+      "conclusionId": "C-ZHOU-MAT",
+      "status": "verifiable",
+      "evidence": [
+        "E-02",
+        "E-05"
+      ],
+      "blockedReason": null
+    },
+    {
+      "conclusionId": "C-SHEN-CERT-MATCH",
+      "status": "verifiable",
+      "evidence": [
+        "E-03",
+        "E-04"
+      ],
+      "blockedReason": null
+    },
+    {
+      "conclusionId": "C-ZHOU-CERT-MATCH",
+      "status": "verifiable",
+      "evidence": [
+        "E-02",
+        "E-05"
+      ],
+      "blockedReason": null
+    },
+    {
+      "conclusionId": "C-LINK-58",
+      "status": "blocked",
+      "evidence": null,
+      "blockedReason": "sole-basis-hidden"
+    },
+    {
+      "conclusionId": "C-LINK-59",
+      "status": "blocked",
+      "evidence": null,
+      "blockedReason": "sole-basis-hidden"
+    }
+  ],
+  "leakScan": {
+    "status": "clean",
+    "findings": 0
+  }
+}

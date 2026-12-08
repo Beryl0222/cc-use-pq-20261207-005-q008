@@ -1,0 +1,39 @@
+{
+  "format": "scoped-ops-report-1",
+  "checkedAt": "2026-12-08T02:40:49.993Z",
+  "evidencePackageId": "EVPQ-20261207-005-008",
+  "distributions": [
+    {
+      "scopeId": "cs",
+      "packageId": "DP-cs-c9700675a92d",
+      "recordId": "REC-2fc825a6-1205-4fc2-b6c2-86439c0ccd3e",
+      "ok": true,
+      "findings": []
+    },
+    {
+      "scopeId": "internal",
+      "packageId": "DP-internal-c307d4cf9cf0",
+      "recordId": "REC-31fbee14-941c-41dc-88dc-431d009d33fc",
+      "ok": true,
+      "findings": []
+    },
+    {
+      "scopeId": "merchant-shen",
+      "packageId": "DP-merchant-shen-8efee792fc8e",
+      "recordId": "REC-d828fa88-037d-4b14-99c2-4bd176edda7c",
+      "ok": true,
+      "findings": []
+    },
+    {
+      "scopeId": "merchant-zhou",
+      "packageId": "DP-merchant-zhou-69908eb43b83",
+      "recordId": "REC-8c734bda-ccca-4ffe-a000-8464a51917a8",
+      "ok": true,
+      "findings": []
+    }
+  ],
+  "findings": [],
+  "errorCount": 0,
+  "warningCount": 0,
+  "conflated": false
+}

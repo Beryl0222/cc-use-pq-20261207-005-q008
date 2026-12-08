@@ -1,0 +1,73 @@
+{
+  "ok": true,
+  "command": "generate",
+  "scope": "internal",
+  "packagePath": "/workspace/scope-output/internal.package.json",
+  "recordPath": "/workspace/scope-output/internal.record.json",
+  "packageId": "DP-internal-c307d4cf9cf0",
+  "packageDigest": "ae47b6c52d02a53315f73c7c08819e8f4d825f115734de96040a435c59f7e057",
+  "sources": 5,
+  "items": 2,
+  "evidenceRefs": 7,
+  "conclusions": [
+    {
+      "conclusionId": "C-SHEN-MAT",
+      "status": "verifiable",
+      "evidence": [
+        "E-01",
+        "E-03",
+        "E-04"
+      ],
+      "blockedReason": null
+    },
+    {
+      "conclusionId": "C-ZHOU-MAT",
+      "status": "verifiable",
+      "evidence": [
+        "E-02",
+        "E-05"
+      ],
+      "blockedReason": null
+    },
+    {
+      "conclusionId": "C-SHEN-CERT-MATCH",
+      "status": "verifiable",
+      "evidence": [
+        "E-06",
+        "E-03",
+        "E-04"
+      ],
+      "blockedReason": null
+    },
+    {
+      "conclusionId": "C-ZHOU-CERT-MATCH",
+      "status": "verifiable",
+      "evidence": [
+        "E-07",
+        "E-02",
+        "E-05"
+      ],
+      "blockedReason": null
+    },
+    {
+      "conclusionId": "C-LINK-58",
+      "status": "verifiable",
+      "evidence": [
+        "E-06"
+      ],
+      "blockedReason": null
+    },
+    {
+      "conclusionId": "C-LINK-59",
+      "status": "verifiable",
+      "evidence": [
+        "E-07"
+      ],
+      "blockedReason": null
+    }
+  ],
+  "leakScan": {
+    "status": "clean",
+    "findings": 0
+  }
+}

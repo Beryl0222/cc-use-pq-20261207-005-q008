@@ -1,0 +1,11 @@
+{
+  "ok": true,
+  "command": "review",
+  "credentialId": "CRD-a8db8b37-3b0c-4169-ae9e-49eb756a5b18",
+  "scope": "merchant-shen",
+  "out": "/workspace/scope-output/credential-merchant-shen.json",
+  "reviewer": "merchant-shen-self",
+  "decisionCount": 2,
+  "bindingCount": 3,
+  "derivedDigest": "42a67cf4938f9b26bdbbfb4aa3bc06e6dda2e477000068f5980d19b760603118"
+}

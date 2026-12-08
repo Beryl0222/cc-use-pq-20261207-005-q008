@@ -1,0 +1,134 @@
+{
+  "format": "scoped-derived-material-1",
+  "generatedAt": "2026-12-08T02:40:49.015Z",
+  "evidencePackageId": "EVPQ-20261207-005-008",
+  "caseId": "PQ-20261207-005-008",
+  "title": "质检室范围分发证据包（合成样本：同段两件以姓名区分）",
+  "coordinateUnit": "utf16-code-unit-half-open",
+  "verificationHint": "所有 start/end 均为本派生文本的 UTF-16 半开区间；用证据的 quote 切片或 verify 命令可逐字核对。",
+  "scope": {
+    "scopeId": "merchant-shen",
+    "title": "【货件甲】商家自查范围（仅货件甲）",
+    "audience": "merchant-owner"
+  },
+  "sources": [
+    {
+      "sourceId": "intake",
+      "version": "intake-20261207-v2",
+      "title": "质检收样登记原文",
+      "text": "质检收样登记单（2026-12-07）\n登记员：【检测人员】\n【货件甲】，联系电话【电话号码】，送检两件：【货件甲】的金镶玉戒指，主石和田玉，配石锆石，重量3.26克\n检测人员：【检测人员】\n本批证书编号：【证书编号】。"
+    },
+    {
+      "sourceId": "listing-shen",
+      "version": "listing-l1",
+      "title": "【货件甲】店铺商品文案",
+      "text": "商家文案（店铺账号 【商家账号】，版本 l1）\n【货件甲】的金镶玉戒指：主石和田玉，配石锆石，重量约3.26克。\n联系方式：【电话号码】。"
+    },
+    {
+      "sourceId": "cert-58",
+      "version": "cert-ngtc-c1",
+      "title": "证书 【证书编号】 原文",
+      "text": "珠宝玉石鉴定证书\n证书编号：【证书编号】\n鉴定结果：金镶玉戒指，主石为和田玉（软玉），质量3.26克；配石为锆石。\n检测人员：【检测人员】；审核：【检测人员】。"
+    },
+    {
+      "sourceId": "recon-note",
+      "version": "recon-v1",
+      "title": "质检批次核对备注",
+      "text": "批次核对备注（2026-12-08，版本 recon-v1）\n经逐件比对：【证书编号】 与登记中“【货件甲】的金镶玉戒指”为同一件，重量3.26克一致；"
+    }
+  ],
+  "items": [
+    {
+      "code": "I-1",
+      "alias": "货件甲",
+      "attributes": {
+        "partDescription": "金镶玉戒指",
+        "material": "和田玉（软玉）",
+        "weightText": "3.26克",
+        "weightMg": 3260
+      },
+      "evidenceRefs": [
+        "E-01",
+        "E-03",
+        "E-04"
+      ]
+    }
+  ],
+  "relations": [],
+  "evidence": [
+    {
+      "refId": "E-01",
+      "sourceId": "intake",
+      "start": 53,
+      "end": 83,
+      "quote": "【货件甲】的金镶玉戒指，主石和田玉，配石锆石，重量3.26克",
+      "role": "item-description",
+      "itemCode": "I-1",
+      "fingerprint": "39835616a5945cd2a80519018c8ab095095801eb2b2ce9ee32d4bcfcb8e6f0f9"
+    },
+    {
+      "refId": "E-03",
+      "sourceId": "listing-shen",
+      "start": 36,
+      "end": 55,
+      "quote": "主石和田玉，配石锆石，重量约3.26克",
+      "role": "material-measure",
+      "itemCode": "I-1",
+      "fingerprint": "e58bac41cba2698f9b1c55c02eb3d0b4b4b53c9a94c25bb0dfed71cb7ac34f77"
+    },
+    {
+      "refId": "E-04",
+      "sourceId": "cert-58",
+      "start": 32,
+      "end": 56,
+      "quote": "主石为和田玉（软玉），质量3.26克；配石为锆石",
+      "role": "material-measure",
+      "itemCode": "I-1",
+      "fingerprint": "b359e8cb0e0ba1076eeda5f6529c1f5dd3d3c9b44a950f4b9907160d2773cbf9"
+    }
+  ],
+  "conclusions": [
+    {
+      "conclusionId": "C-SHEN-MAT",
+      "itemCode": "I-1",
+      "alias": "货件甲",
+      "kind": "material-weight",
+      "statement": "【货件甲】的金镶玉戒指主石为和田玉（软玉），重量3.26克，收样登记、商家文案与证书三处一致。",
+      "status": "verifiable",
+      "verdict": "supported",
+      "evidence": [
+        "E-01",
+        "E-03",
+        "E-04"
+      ]
+    },
+    {
+      "conclusionId": "C-SHEN-CERT-MATCH",
+      "itemCode": "I-1",
+      "alias": "货件甲",
+      "kind": "identity-correspondence",
+      "statement": "证书 【证书编号】 与【货件甲】送检的金镶玉戒指为同一件，且主石材质均为和田玉。",
+      "status": "verifiable",
+      "verdict": "supported",
+      "evidence": [
+        "E-03",
+        "E-04"
+      ]
+    },
+    {
+      "conclusionId": "C-LINK-58",
+      "itemCode": "I-1",
+      "alias": "货件甲",
+      "kind": "identity-link-only",
+      "statement": "核对确认：【证书编号】 就是【货件甲】名下那枚金镶玉戒指的证书。",
+      "status": "blocked",
+      "blocked": {
+        "reasonCode": "sole-basis-hidden",
+        "message": "支持该结论的唯一鉴定依据在当前接收范围被遮蔽或不可见；外发材料不下确定结论，也不提供空引用。",
+        "withheldCount": 1
+      }
+    }
+  ],
+  "packageId": "DP-merchant-shen-8efee792fc8e",
+  "packageDigest": "42a67cf4938f9b26bdbbfb4aa3bc06e6dda2e477000068f5980d19b760603118"
+}

@@ -30,3 +30,25 @@
 正文用明确部件词或整件默认范围表达。逗号内的连续说明可以沿用前一处部件，句子和段落结束时重新判定。直接引用、类比和不确定陈述单独保留。词表允许一个别名具有多个已登记义项。核对时使用实际部件和对应属性，材质下位术语可支持上位声明。重量统一为毫克，尺寸统一为微米，明确给出的区间与量差保留上下限和开闭边界。相互排斥的已确认结果会进入冲突或待复核。材质或产地互斥判断只在同一部件内成立，证书没有提到的处理方式归为证据不足。
 
 检索把中文相邻字组和登记过的术语共同用于候选排序，返回原文字段和坐标。检索命中的文字可帮助编辑定位，一旦进入核对仍须符合认定部件、属性和陈述状态的规则。词表替换会重跑同一组输入，人工复核通过报告指纹绑定明确版本。
+
+## 按接收范围分发与核对（pq-20261207-005-008）
+
+质检室需要给客服、不同商家和授权内部人员分发不同版本的核对材料：原文常用商家姓名、检测人员姓名、电话号码、证书编号指代“某人的那一件”，同一段还可能有两件货靠姓名区分。`src/scoped/` 是独立于上述 audit 流水线的范围分发子系统，入口为 `node dist/src/scoped/cli.js`，完整格式与语义见 [`docs/scoped-distribution.md`](docs/scoped-distribution.md)，合成证据包在 `fixtures/scoped/`。
+
+```bash
+npm run scope:fixtures   # 重建 fixtures/scoped 下的证据包、范围策略与复核样例
+npm run scope:demo       # 一键跑完四范围生成、核对、查询、复核凭据、跨范围判定、运营混同检查
+npm test                 # 原 26 个业务测试 + tests/scoped 的 8 个端到端测试
+```
+
+| 入口 | 用途 |
+| --- | --- |
+| `scoped/cli.js generate --evidence <证据包> --policy <策略> --scope <范围> --out <外发包> [--record <内部记录>] [--report <md>]` | 对同一件先后生成多个接收范围的可单独核对材料；识别值按策略遮蔽/替换为稳定代称，商家范围可按件别投影；写出前做全包泄漏扫描 |
+| `scoped/cli.js verify --package <包> --ref E-01`（或 `--source/--start/--end`） | 收件人用派生材料里的 UTF-16 位置重新切片，核对所引用的可见文字与包指纹 |
+| `scoped/cli.js query --package <包> --query <词>` | 只在收件人自己的派生文本内检索，返回派生坐标；隐藏身份值检索为空 |
+| `scoped/cli.js review --package <包> --reviews <复核.json> --secret <密钥文件> --out <凭据.json>` | 收件人提交复核，校验结论/引用归属后签发 HMAC 签名、绑定材料与证据指纹的复核凭据；`keygen --out <key>` 生成密钥 |
+| `scoped/cli.js credential-check --credential <凭据> --package <目标范围包> [--record <目标记录>] --secret <密钥>` | 把一个范围的凭据拿到另一范围重用时，按证据指纹逐条判定 `applicable/partial/not-applicable/invalid` |
+| `scoped/cli.js trace --record <内部记录> [--ref E-01\|--alias 货件甲\|--conclusion C-..]` | 授权人员定位外发引用对应的原片段、来源版本、原坐标与规范件别 |
+| `scoped/cli.js ops-check --evidence <证据包> [--record <记录> 可重复 \| --out-dir <目录>] [--strict]` | 运营检查新外发件的指纹、坐标、泄漏，以及是否把两个原本不同的证据/件别混成同一个（`CONFLATION_ITEM_MERGED`） |
+
+关键保证：姓名作为同段两件货区分依据时，替换为跨范围稳定的代称（货件甲/货件乙），代称位置、部件、重量、结论的件别绑定完整保留；所有识别值在全部来源、标题、陈述和检索索引中全局清除，无法经其他字段或检索重现。结论唯一的鉴定依据在某范围被隐藏时，该结论在材料中标记为 `blocked`（`sole-basis-hidden`），不给出带空引用的确定结论；若仍有独立可见证据，则输出 `verifiable` 并只附可用引用。

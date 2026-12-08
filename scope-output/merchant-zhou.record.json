@@ -1,0 +1,366 @@
+{
+  "format": "scoped-distribution-record-1",
+  "recordId": "REC-8c734bda-ccca-4ffe-a000-8464a51917a8",
+  "createdAt": "2026-12-08T02:40:49.084Z",
+  "evidencePackageId": "EVPQ-20261207-005-008",
+  "evidenceDigest": "5328d0e3f523ac2fef7534b888dc3f27e924ce21e1c1075a01ab318671f9512a",
+  "scope": {
+    "scopeId": "merchant-zhou",
+    "title": "周明远商家自查范围（仅货件乙）",
+    "audience": "merchant-owner",
+    "itemAccess": [
+      "ITEM-ZHOU-NECKLACE"
+    ],
+    "revealClasses": [],
+    "aliasMerchantNames": true
+  },
+  "derivedPackageId": "DP-merchant-zhou-69908eb43b83",
+  "derivedDigest": "655b8169bce42e4449a277d833e1d1f0f9db72b4612ee5e6af64e0dd65e78ded",
+  "aliasMap": {
+    "货件乙": {
+      "code": "I-2",
+      "canonicalItemId": "ITEM-ZHOU-NECKLACE"
+    }
+  },
+  "refMap": {
+    "E-01": {
+      "emitted": false,
+      "canonicalEvidenceId": "EV-INTAKE-SHEN-CLAUSE",
+      "itemId": "ITEM-SHEN-RING",
+      "role": "item-description",
+      "fingerprint": "39835616a5945cd2a80519018c8ab095095801eb2b2ce9ee32d4bcfcb8e6f0f9",
+      "origin": {
+        "sourceId": "intake",
+        "version": "intake-20261207-v2",
+        "start": 53,
+        "end": 81,
+        "originalText": "沈玉珍的金镶玉戒指，主石和田玉，配石锆石，重量3.26克"
+      },
+      "withheldReason": "证据区间被范围投影删除"
+    },
+    "E-02": {
+      "emitted": true,
+      "refId": "E-02",
+      "canonicalEvidenceId": "EV-INTAKE-ZHOU-CLAUSE",
+      "itemId": "ITEM-ZHOU-NECKLACE",
+      "role": "item-description",
+      "fingerprint": "d2e72ffb58641159391c32af7f401c0f12cb55a81032b0f5dd0d4805fd60935c",
+      "origin": {
+        "sourceId": "intake",
+        "version": "intake-20261207-v2",
+        "start": 107,
+        "end": 136,
+        "originalText": "周明远的铂金项链，主石翡翠，配石蓝色蓝宝石，重量7.80克"
+      }
+    },
+    "E-03": {
+      "emitted": false,
+      "canonicalEvidenceId": "EV-LIST-SHEN-MAT",
+      "itemId": "ITEM-SHEN-RING",
+      "role": "material-measure",
+      "fingerprint": "e58bac41cba2698f9b1c55c02eb3d0b4b4b53c9a94c25bb0dfed71cb7ac34f77",
+      "origin": {
+        "sourceId": "listing-shen",
+        "version": "listing-l1",
+        "start": 39,
+        "end": 58,
+        "originalText": "主石和田玉，配石锆石，重量约3.26克"
+      },
+      "withheldReason": "来源不在当前范围"
+    },
+    "E-04": {
+      "emitted": false,
+      "canonicalEvidenceId": "EV-CERT58-MAT",
+      "itemId": "ITEM-SHEN-RING",
+      "role": "material-measure",
+      "fingerprint": "b359e8cb0e0ba1076eeda5f6529c1f5dd3d3c9b44a950f4b9907160d2773cbf9",
+      "origin": {
+        "sourceId": "cert-58",
+        "version": "cert-ngtc-c1",
+        "start": 44,
+        "end": 68,
+        "originalText": "主石为和田玉（软玉），质量3.26克；配石为锆石"
+      },
+      "withheldReason": "来源不在当前范围"
+    },
+    "E-05": {
+      "emitted": true,
+      "refId": "E-05",
+      "canonicalEvidenceId": "EV-CERT59-MAT",
+      "itemId": "ITEM-ZHOU-NECKLACE",
+      "role": "material-measure",
+      "fingerprint": "ac4bb14e229250e77ae8119a2fa9e5ddb90e756b9d3490dd823354f155d65c8c",
+      "origin": {
+        "sourceId": "cert-59",
+        "version": "cert-ngtc-c1",
+        "start": 43,
+        "end": 65,
+        "originalText": "主石为翡翠，质量7.80克；配石为蓝色蓝宝石"
+      }
+    },
+    "E-06": {
+      "emitted": false,
+      "canonicalEvidenceId": "EV-RECON-58",
+      "itemId": "ITEM-SHEN-RING",
+      "role": "identity-link",
+      "fingerprint": "90524922b2c17642c9be1c268d848b3a1ab4f127ac4299795e7a838c73b89708",
+      "origin": {
+        "sourceId": "recon-note",
+        "version": "recon-v1",
+        "start": 37,
+        "end": 85,
+        "originalText": "NGTC-20261207-0058 与登记中“沈玉珍的金镶玉戒指”为同一件，重量3.26克一致"
+      },
+      "withheldReason": "证据区间被范围投影删除"
+    },
+    "E-07": {
+      "emitted": false,
+      "canonicalEvidenceId": "EV-RECON-59",
+      "itemId": "ITEM-ZHOU-NECKLACE",
+      "role": "identity-link",
+      "fingerprint": "671e19eed241e3199e419e5d2e69b397363af6fab3a68588ae964de173aeefe5",
+      "origin": {
+        "sourceId": "recon-note",
+        "version": "recon-v1",
+        "start": 86,
+        "end": 130,
+        "originalText": "NGTC-20261207-0059 与“周明远的铂金项链”为同一件，重量7.80克一致"
+      },
+      "withheldReason": "在该范围未作为可用引用发出"
+    }
+  },
+  "fingerprintIndex": {
+    "39835616a5945cd2a80519018c8ab095095801eb2b2ce9ee32d4bcfcb8e6f0f9": {
+      "canonicalEvidenceId": "EV-INTAKE-SHEN-CLAUSE",
+      "emitted": false
+    },
+    "d2e72ffb58641159391c32af7f401c0f12cb55a81032b0f5dd0d4805fd60935c": {
+      "canonicalEvidenceId": "EV-INTAKE-ZHOU-CLAUSE",
+      "emitted": true,
+      "refId": "E-02"
+    },
+    "e58bac41cba2698f9b1c55c02eb3d0b4b4b53c9a94c25bb0dfed71cb7ac34f77": {
+      "canonicalEvidenceId": "EV-LIST-SHEN-MAT",
+      "emitted": false
+    },
+    "b359e8cb0e0ba1076eeda5f6529c1f5dd3d3c9b44a950f4b9907160d2773cbf9": {
+      "canonicalEvidenceId": "EV-CERT58-MAT",
+      "emitted": false
+    },
+    "ac4bb14e229250e77ae8119a2fa9e5ddb90e756b9d3490dd823354f155d65c8c": {
+      "canonicalEvidenceId": "EV-CERT59-MAT",
+      "emitted": true,
+      "refId": "E-05"
+    },
+    "90524922b2c17642c9be1c268d848b3a1ab4f127ac4299795e7a838c73b89708": {
+      "canonicalEvidenceId": "EV-RECON-58",
+      "emitted": false
+    },
+    "671e19eed241e3199e419e5d2e69b397363af6fab3a68588ae964de173aeefe5": {
+      "canonicalEvidenceId": "EV-RECON-59",
+      "emitted": false
+    }
+  },
+  "conclusionMap": {
+    "C-SHEN-MAT": {
+      "itemId": "ITEM-SHEN-RING",
+      "outwardStatus": "excluded",
+      "refIds": []
+    },
+    "C-ZHOU-MAT": {
+      "itemId": "ITEM-ZHOU-NECKLACE",
+      "outwardStatus": "verifiable",
+      "refIds": [
+        "E-02",
+        "E-05"
+      ]
+    },
+    "C-SHEN-CERT-MATCH": {
+      "itemId": "ITEM-SHEN-RING",
+      "outwardStatus": "excluded",
+      "refIds": []
+    },
+    "C-ZHOU-CERT-MATCH": {
+      "itemId": "ITEM-ZHOU-NECKLACE",
+      "outwardStatus": "verifiable",
+      "refIds": [
+        "E-02",
+        "E-05"
+      ]
+    },
+    "C-LINK-58": {
+      "itemId": "ITEM-SHEN-RING",
+      "outwardStatus": "excluded",
+      "refIds": []
+    },
+    "C-LINK-59": {
+      "itemId": "ITEM-ZHOU-NECKLACE",
+      "outwardStatus": "blocked",
+      "refIds": []
+    }
+  },
+  "redactions": [
+    {
+      "sourceId": "intake",
+      "kind": "mask",
+      "origStart": 24,
+      "origEnd": 27,
+      "outStart": 24,
+      "outEnd": 30,
+      "replacement": "【检测人员】",
+      "identityId": "ID-ZHAO",
+      "identityClass": "inspector-name"
+    },
+    {
+      "sourceId": "intake",
+      "kind": "drop",
+      "origStart": 28,
+      "origEnd": 82,
+      "outStart": 31,
+      "outEnd": 31,
+      "replacement": "",
+      "itemId": "ITEM-SHEN-RING"
+    },
+    {
+      "sourceId": "intake",
+      "kind": "alias",
+      "origStart": 82,
+      "origEnd": 85,
+      "outStart": 31,
+      "outEnd": 36,
+      "replacement": "【货件乙】",
+      "identityId": "ID-ZHOU",
+      "identityClass": "merchant-name",
+      "itemId": "ITEM-ZHOU-NECKLACE"
+    },
+    {
+      "sourceId": "intake",
+      "kind": "mask",
+      "origStart": 90,
+      "origEnd": 101,
+      "outStart": 41,
+      "outEnd": 47,
+      "replacement": "【电话号码】",
+      "identityId": "ID-PHONE-ZHOU",
+      "identityClass": "phone",
+      "itemId": "ITEM-ZHOU-NECKLACE"
+    },
+    {
+      "sourceId": "intake",
+      "kind": "alias",
+      "origStart": 107,
+      "origEnd": 110,
+      "outStart": 53,
+      "outEnd": 58,
+      "replacement": "【货件乙】",
+      "identityId": "ID-ZHOU",
+      "identityClass": "merchant-name",
+      "itemId": "ITEM-ZHOU-NECKLACE"
+    },
+    {
+      "sourceId": "intake",
+      "kind": "mask",
+      "origStart": 143,
+      "origEnd": 145,
+      "outStart": 91,
+      "outEnd": 97,
+      "replacement": "【检测人员】",
+      "identityId": "ID-LIN",
+      "identityClass": "inspector-name"
+    },
+    {
+      "sourceId": "intake",
+      "kind": "drop",
+      "origStart": 153,
+      "origEnd": 172,
+      "outStart": 105,
+      "outEnd": 105,
+      "replacement": "",
+      "itemId": "ITEM-SHEN-RING"
+    },
+    {
+      "sourceId": "intake",
+      "kind": "mask",
+      "origStart": 172,
+      "origEnd": 190,
+      "outStart": 105,
+      "outEnd": 111,
+      "replacement": "【证书编号】",
+      "identityId": "ID-CERT-59",
+      "identityClass": "certificate-no",
+      "itemId": "ITEM-ZHOU-NECKLACE"
+    },
+    {
+      "sourceId": "cert-59",
+      "kind": "mask",
+      "origStart": 14,
+      "origEnd": 32,
+      "outStart": 14,
+      "outEnd": 20,
+      "replacement": "【证书编号】",
+      "identityId": "ID-CERT-59",
+      "identityClass": "certificate-no",
+      "itemId": "ITEM-ZHOU-NECKLACE"
+    },
+    {
+      "sourceId": "cert-59",
+      "kind": "mask",
+      "origStart": 72,
+      "origEnd": 74,
+      "outStart": 60,
+      "outEnd": 66,
+      "replacement": "【检测人员】",
+      "identityId": "ID-LIN",
+      "identityClass": "inspector-name"
+    },
+    {
+      "sourceId": "cert-59",
+      "kind": "mask",
+      "origStart": 78,
+      "origEnd": 81,
+      "outStart": 70,
+      "outEnd": 76,
+      "replacement": "【检测人员】",
+      "identityId": "ID-ZHAO",
+      "identityClass": "inspector-name"
+    },
+    {
+      "sourceId": "recon-note",
+      "kind": "drop",
+      "origStart": 31,
+      "origEnd": 86,
+      "outStart": 31,
+      "outEnd": 31,
+      "replacement": "",
+      "itemId": "ITEM-SHEN-RING"
+    },
+    {
+      "sourceId": "recon-note",
+      "kind": "mask",
+      "origStart": 86,
+      "origEnd": 104,
+      "outStart": 31,
+      "outEnd": 37,
+      "replacement": "【证书编号】",
+      "identityId": "ID-CERT-59",
+      "identityClass": "certificate-no",
+      "itemId": "ITEM-ZHOU-NECKLACE"
+    },
+    {
+      "sourceId": "recon-note",
+      "kind": "alias",
+      "origStart": 107,
+      "origEnd": 110,
+      "outStart": 40,
+      "outEnd": 45,
+      "replacement": "【货件乙】",
+      "identityId": "ID-ZHOU",
+      "identityClass": "merchant-name",
+      "itemId": "ITEM-ZHOU-NECKLACE"
+    }
+  ],
+  "leakScan": {
+    "status": "clean",
+    "findings": 0
+  }
+}

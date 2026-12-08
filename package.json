@@ -4,6 +4,6 @@
  "private":true,
  "type":"module",
  "engines":{"node":">=22.16"},
- "scripts":{"build":"node ./node_modules/typescript/bin/tsc -p tsconfig.json","test":"npm run build && node --test dist/tests/*.test.js","acceptance":"node dist/src/acceptance.js"},
+ "scripts":{"build":"node ./node_modules/typescript/bin/tsc -p tsconfig.json","test":"npm run build && node --test dist/tests/*.test.js dist/tests/scoped/*.test.js","test:scope":"npm run build && node --test dist/tests/scoped/*.test.js","scope":"node dist/src/scoped/cli.js","acceptance":"node dist/src/acceptance.js","scope:fixtures":"node scripts/build-scoped-fixture.mjs","scope:demo":"bash scripts/scoped-demo.sh"},
  "devDependencies":{"@types/node":"22.15.30","typescript":"5.8.3"}
 }

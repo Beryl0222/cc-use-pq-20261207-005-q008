@@ -1,0 +1,44 @@
+{
+  "format": "scoped-review-request-1",
+  "reviewer": "cs-agent-07",
+  "submittedAt": "2026-12-08T10:15:00+08:00",
+  "decisions": [
+    {
+      "conclusionId": "C-SHEN-MAT",
+      "outcome": "confirm",
+      "reason": "派生位置 E-01/E-03/E-04 切片均与可见文字一致，材质与重量相互印证。",
+      "evidence": [
+        "E-01",
+        "E-03",
+        "E-04"
+      ]
+    },
+    {
+      "conclusionId": "C-ZHOU-MAT",
+      "outcome": "confirm",
+      "reason": "E-02 与 E-05 的部件、材质、重量位置可核对一致。",
+      "evidence": [
+        "E-02",
+        "E-05"
+      ]
+    },
+    {
+      "conclusionId": "C-SHEN-CERT-MATCH",
+      "outcome": "confirm",
+      "reason": "身份对应依据在本范围已遮蔽，但 E-03/E-04 两份独立材质证据仍支持材质结论。",
+      "evidence": [
+        "E-03",
+        "E-04"
+      ]
+    },
+    {
+      "conclusionId": "C-ZHOU-CERT-MATCH",
+      "outcome": "confirm",
+      "reason": "身份对应依据已遮蔽，E-02/E-05 独立证据可复核材质结论。",
+      "evidence": [
+        "E-02",
+        "E-05"
+      ]
+    }
+  ]
+}

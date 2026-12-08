@@ -1,0 +1,270 @@
+{
+  "format": "scoped-derived-material-1",
+  "generatedAt": "2026-12-08T02:40:48.880Z",
+  "evidencePackageId": "EVPQ-20261207-005-008",
+  "caseId": "PQ-20261207-005-008",
+  "title": "质检室范围分发证据包（合成样本：同段两件以姓名区分）",
+  "coordinateUnit": "utf16-code-unit-half-open",
+  "verificationHint": "所有 start/end 均为本派生文本的 UTF-16 半开区间；用证据的 quote 切片或 verify 命令可逐字核对。",
+  "scope": {
+    "scopeId": "internal",
+    "title": "质检授权内部范围",
+    "audience": "qc-authorized"
+  },
+  "sources": [
+    {
+      "sourceId": "intake",
+      "version": "intake-20261207-v2",
+      "title": "质检收样登记原文",
+      "text": "质检收样登记单（2026-12-07）\n登记员：赵启铭\n沈玉珍，联系电话13802617049，送检两件：沈玉珍的金镶玉戒指，主石和田玉，配石锆石，重量3.26克；周明远，联系电话13911772260，送检一件：周明远的铂金项链，主石翡翠，配石蓝色蓝宝石，重量7.80克。\n检测人员：林慧\n本批证书编号：NGTC-20261207-0058、NGTC-20261207-0059。"
+    },
+    {
+      "sourceId": "listing-shen",
+      "version": "listing-l1",
+      "title": "沈玉珍店铺商品文案",
+      "text": "商家文案（店铺账号 shen_yuzhen，版本 l1）\n沈玉珍的金镶玉戒指：主石和田玉，配石锆石，重量约3.26克。\n联系方式：13802617049。"
+    },
+    {
+      "sourceId": "cert-58",
+      "version": "cert-ngtc-c1",
+      "title": "证书 NGTC-20261207-0058 原文",
+      "text": "珠宝玉石鉴定证书\n证书编号：NGTC-20261207-0058\n鉴定结果：金镶玉戒指，主石为和田玉（软玉），质量3.26克；配石为锆石。\n检测人员：林慧；审核：赵启铭。"
+    },
+    {
+      "sourceId": "cert-59",
+      "version": "cert-ngtc-c1",
+      "title": "证书 NGTC-20261207-0059 原文",
+      "text": "珠宝玉石鉴定证书\n证书编号：NGTC-20261207-0059\n鉴定结果：铂金项链，主石为翡翠，质量7.80克；配石为蓝色蓝宝石。\n检测人员：林慧；审核：赵启铭。"
+    },
+    {
+      "sourceId": "recon-note",
+      "version": "recon-v1",
+      "title": "质检批次核对备注",
+      "text": "批次核对备注（2026-12-08，版本 recon-v1）\n经逐件比对：NGTC-20261207-0058 与登记中“沈玉珍的金镶玉戒指”为同一件，重量3.26克一致；NGTC-20261207-0059 与“周明远的铂金项链”为同一件，重量7.80克一致。"
+    }
+  ],
+  "items": [
+    {
+      "code": "I-1",
+      "alias": "货件甲",
+      "attributes": {
+        "partDescription": "金镶玉戒指",
+        "material": "和田玉（软玉）",
+        "weightText": "3.26克",
+        "weightMg": 3260
+      },
+      "evidenceRefs": [
+        "E-01",
+        "E-03",
+        "E-04",
+        "E-06"
+      ]
+    },
+    {
+      "code": "I-2",
+      "alias": "货件乙",
+      "attributes": {
+        "partDescription": "铂金项链",
+        "material": "翡翠",
+        "weightText": "7.80克",
+        "weightMg": 7800
+      },
+      "evidenceRefs": [
+        "E-02",
+        "E-05",
+        "E-07"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "relationId": "REL-INTAKE-PAIR",
+      "type": "same-paragraph-item-distinction",
+      "sourceId": "intake",
+      "items": [
+        {
+          "code": "I-1",
+          "alias": "货件甲"
+        },
+        {
+          "code": "I-2",
+          "alias": "货件乙"
+        }
+      ],
+      "aliasSpans": [],
+      "note": "同一段收样登记中，两个商家姓名分别作为两件货的区分依据，各自绑定部件描述与重量。"
+    },
+    {
+      "relationId": "REL-RECON-PAIR",
+      "type": "same-paragraph-item-distinction",
+      "sourceId": "recon-note",
+      "items": [
+        {
+          "code": "I-1",
+          "alias": "货件甲"
+        },
+        {
+          "code": "I-2",
+          "alias": "货件乙"
+        }
+      ],
+      "aliasSpans": [],
+      "note": "同一段核对备注中，证书编号与姓名共同把两句比对分别绑定到两件货。"
+    }
+  ],
+  "evidence": [
+    {
+      "refId": "E-01",
+      "sourceId": "intake",
+      "start": 53,
+      "end": 81,
+      "quote": "沈玉珍的金镶玉戒指，主石和田玉，配石锆石，重量3.26克",
+      "role": "item-description",
+      "itemCode": "I-1",
+      "fingerprint": "39835616a5945cd2a80519018c8ab095095801eb2b2ce9ee32d4bcfcb8e6f0f9"
+    },
+    {
+      "refId": "E-02",
+      "sourceId": "intake",
+      "start": 107,
+      "end": 136,
+      "quote": "周明远的铂金项链，主石翡翠，配石蓝色蓝宝石，重量7.80克",
+      "role": "item-description",
+      "itemCode": "I-2",
+      "fingerprint": "d2e72ffb58641159391c32af7f401c0f12cb55a81032b0f5dd0d4805fd60935c"
+    },
+    {
+      "refId": "E-03",
+      "sourceId": "listing-shen",
+      "start": 39,
+      "end": 58,
+      "quote": "主石和田玉，配石锆石，重量约3.26克",
+      "role": "material-measure",
+      "itemCode": "I-1",
+      "fingerprint": "e58bac41cba2698f9b1c55c02eb3d0b4b4b53c9a94c25bb0dfed71cb7ac34f77"
+    },
+    {
+      "refId": "E-04",
+      "sourceId": "cert-58",
+      "start": 44,
+      "end": 68,
+      "quote": "主石为和田玉（软玉），质量3.26克；配石为锆石",
+      "role": "material-measure",
+      "itemCode": "I-1",
+      "fingerprint": "b359e8cb0e0ba1076eeda5f6529c1f5dd3d3c9b44a950f4b9907160d2773cbf9"
+    },
+    {
+      "refId": "E-05",
+      "sourceId": "cert-59",
+      "start": 43,
+      "end": 65,
+      "quote": "主石为翡翠，质量7.80克；配石为蓝色蓝宝石",
+      "role": "material-measure",
+      "itemCode": "I-2",
+      "fingerprint": "ac4bb14e229250e77ae8119a2fa9e5ddb90e756b9d3490dd823354f155d65c8c"
+    },
+    {
+      "refId": "E-06",
+      "sourceId": "recon-note",
+      "start": 37,
+      "end": 85,
+      "quote": "NGTC-20261207-0058 与登记中“沈玉珍的金镶玉戒指”为同一件，重量3.26克一致",
+      "role": "identity-link",
+      "itemCode": "I-1",
+      "fingerprint": "90524922b2c17642c9be1c268d848b3a1ab4f127ac4299795e7a838c73b89708"
+    },
+    {
+      "refId": "E-07",
+      "sourceId": "recon-note",
+      "start": 86,
+      "end": 130,
+      "quote": "NGTC-20261207-0059 与“周明远的铂金项链”为同一件，重量7.80克一致",
+      "role": "identity-link",
+      "itemCode": "I-2",
+      "fingerprint": "671e19eed241e3199e419e5d2e69b397363af6fab3a68588ae964de173aeefe5"
+    }
+  ],
+  "conclusions": [
+    {
+      "conclusionId": "C-SHEN-MAT",
+      "itemCode": "I-1",
+      "alias": "货件甲",
+      "kind": "material-weight",
+      "statement": "沈玉珍的金镶玉戒指主石为和田玉（软玉），重量3.26克，收样登记、商家文案与证书三处一致。",
+      "status": "verifiable",
+      "verdict": "supported",
+      "evidence": [
+        "E-01",
+        "E-03",
+        "E-04"
+      ]
+    },
+    {
+      "conclusionId": "C-ZHOU-MAT",
+      "itemCode": "I-2",
+      "alias": "货件乙",
+      "kind": "material-weight",
+      "statement": "周明远的铂金项链主石为翡翠，重量7.80克，收样登记与证书一致。",
+      "status": "verifiable",
+      "verdict": "supported",
+      "evidence": [
+        "E-02",
+        "E-05"
+      ]
+    },
+    {
+      "conclusionId": "C-SHEN-CERT-MATCH",
+      "itemCode": "I-1",
+      "alias": "货件甲",
+      "kind": "identity-correspondence",
+      "statement": "证书 NGTC-20261207-0058 与沈玉珍送检的金镶玉戒指为同一件，且主石材质均为和田玉。",
+      "status": "verifiable",
+      "verdict": "supported",
+      "evidence": [
+        "E-06",
+        "E-03",
+        "E-04"
+      ]
+    },
+    {
+      "conclusionId": "C-ZHOU-CERT-MATCH",
+      "itemCode": "I-2",
+      "alias": "货件乙",
+      "kind": "identity-correspondence",
+      "statement": "证书 NGTC-20261207-0059 与周明远送检的铂金项链为同一件，且主石材质均为翡翠。",
+      "status": "verifiable",
+      "verdict": "supported",
+      "evidence": [
+        "E-07",
+        "E-02",
+        "E-05"
+      ]
+    },
+    {
+      "conclusionId": "C-LINK-58",
+      "itemCode": "I-1",
+      "alias": "货件甲",
+      "kind": "identity-link-only",
+      "statement": "核对确认：NGTC-20261207-0058 就是沈玉珍名下那枚金镶玉戒指的证书。",
+      "status": "verifiable",
+      "verdict": "supported",
+      "evidence": [
+        "E-06"
+      ]
+    },
+    {
+      "conclusionId": "C-LINK-59",
+      "itemCode": "I-2",
+      "alias": "货件乙",
+      "kind": "identity-link-only",
+      "statement": "核对确认：NGTC-20261207-0059 就是周明远名下那条铂金项链的证书。",
+      "status": "verifiable",
+      "verdict": "supported",
+      "evidence": [
+        "E-07"
+      ]
+    }
+  ],
+  "packageId": "DP-internal-c307d4cf9cf0",
+  "packageDigest": "ae47b6c52d02a53315f73c7c08819e8f4d825f115734de96040a435c59f7e057"
+}

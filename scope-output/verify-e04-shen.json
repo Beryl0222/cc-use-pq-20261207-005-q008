@@ -1,0 +1,11 @@
+{
+  "ok": true,
+  "mode": "ref",
+  "refId": "E-04",
+  "sourceId": "cert-58",
+  "start": 32,
+  "end": 56,
+  "expected": "主石为和田玉（软玉），质量3.26克；配石为锆石",
+  "actual": "主石为和田玉（软玉），质量3.26克；配石为锆石",
+  "packageDigestOk": true
+}

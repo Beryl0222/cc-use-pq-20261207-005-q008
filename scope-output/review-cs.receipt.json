@@ -1,0 +1,11 @@
+{
+  "ok": true,
+  "command": "review",
+  "credentialId": "CRD-2098d65f-4ad3-4ca0-b789-75afc0a97c39",
+  "scope": "cs",
+  "out": "/workspace/scope-output/credential-cs.json",
+  "reviewer": "cs-agent-07",
+  "decisionCount": 4,
+  "bindingCount": 5,
+  "derivedDigest": "ca7ac3c8a26c9be16423152b4dee2e13be6d222926355c30e92c7de22470e23c"
+}

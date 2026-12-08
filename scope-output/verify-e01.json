@@ -1,0 +1,11 @@
+{
+  "ok": true,
+  "mode": "ref",
+  "refId": "E-01",
+  "sourceId": "intake",
+  "start": 53,
+  "end": 83,
+  "expected": "【货件甲】的金镶玉戒指，主石和田玉，配石锆石，重量3.26克",
+  "actual": "【货件甲】的金镶玉戒指，主石和田玉，配石锆石，重量3.26克",
+  "packageDigestOk": true
+}

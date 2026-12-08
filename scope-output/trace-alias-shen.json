@@ -1,0 +1,85 @@
+{
+  "ok": true,
+  "mode": "alias-trace",
+  "authorized": true,
+  "alias": "货件甲",
+  "code": "I-1",
+  "canonicalItemId": "ITEM-SHEN-RING",
+  "refs": [
+    {
+      "refId": "E-01",
+      "emitted": true,
+      "canonicalEvidenceId": "EV-INTAKE-SHEN-CLAUSE",
+      "origin": {
+        "sourceId": "intake",
+        "version": "intake-20261207-v2",
+        "start": 53,
+        "end": 81,
+        "originalText": "沈玉珍的金镶玉戒指，主石和田玉，配石锆石，重量3.26克"
+      }
+    },
+    {
+      "refId": "E-03",
+      "emitted": true,
+      "canonicalEvidenceId": "EV-LIST-SHEN-MAT",
+      "origin": {
+        "sourceId": "listing-shen",
+        "version": "listing-l1",
+        "start": 39,
+        "end": 58,
+        "originalText": "主石和田玉，配石锆石，重量约3.26克"
+      }
+    },
+    {
+      "refId": "E-04",
+      "emitted": true,
+      "canonicalEvidenceId": "EV-CERT58-MAT",
+      "origin": {
+        "sourceId": "cert-58",
+        "version": "cert-ngtc-c1",
+        "start": 44,
+        "end": 68,
+        "originalText": "主石为和田玉（软玉），质量3.26克；配石为锆石"
+      }
+    },
+    {
+      "refId": "E-06",
+      "emitted": false,
+      "canonicalEvidenceId": "EV-RECON-58",
+      "origin": {
+        "sourceId": "recon-note",
+        "version": "recon-v1",
+        "start": 37,
+        "end": 85,
+        "originalText": "NGTC-20261207-0058 与登记中“沈玉珍的金镶玉戒指”为同一件，重量3.26克一致"
+      }
+    }
+  ],
+  "conclusions": [
+    {
+      "conclusionId": "C-SHEN-MAT",
+      "itemId": "ITEM-SHEN-RING",
+      "outwardStatus": "verifiable",
+      "refIds": [
+        "E-01",
+        "E-03",
+        "E-04"
+      ]
+    },
+    {
+      "conclusionId": "C-SHEN-CERT-MATCH",
+      "itemId": "ITEM-SHEN-RING",
+      "outwardStatus": "verifiable",
+      "refIds": [
+        "E-03",
+        "E-04"
+      ]
+    },
+    {
+      "conclusionId": "C-LINK-58",
+      "itemId": "ITEM-SHEN-RING",
+      "outwardStatus": "blocked",
+      "refIds": []
+    }
+  ]
+}

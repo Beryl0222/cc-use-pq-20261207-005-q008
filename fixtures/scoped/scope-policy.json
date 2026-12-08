@@ -1,0 +1,59 @@
+{
+  "format": "scoped-scope-policy-1",
+  "revision": "policy-v1",
+  "maskLabels": {
+    "merchant-name": "【商家姓名】",
+    "inspector-name": "【检测人员】",
+    "phone": "【电话号码】",
+    "certificate-no": "【证书编号】",
+    "account": "【商家账号】"
+  },
+  "scopes": [
+    {
+      "scopeId": "internal",
+      "title": "质检授权内部范围",
+      "audience": "qc-authorized",
+      "itemAccess": "all",
+      "revealClasses": [
+        "merchant-name",
+        "inspector-name",
+        "phone",
+        "certificate-no",
+        "account"
+      ],
+      "aliasMerchantNames": false,
+      "traceAuthorized": true
+    },
+    {
+      "scopeId": "cs",
+      "title": "客服核对范围",
+      "audience": "customer-service",
+      "itemAccess": "all",
+      "revealClasses": [],
+      "aliasMerchantNames": true,
+      "traceAuthorized": false
+    },
+    {
+      "scopeId": "merchant-shen",
+      "title": "沈玉珍商家自查范围（仅货件甲）",
+      "audience": "merchant-owner",
+      "itemAccess": [
+        "ITEM-SHEN-RING"
+      ],
+      "revealClasses": [],
+      "aliasMerchantNames": true,
+      "traceAuthorized": false
+    },
+    {
+      "scopeId": "merchant-zhou",
+      "title": "周明远商家自查范围（仅货件乙）",
+      "audience": "merchant-owner",
+      "itemAccess": [
+        "ITEM-ZHOU-NECKLACE"
+      ],
+      "revealClasses": [],
+      "aliasMerchantNames": true,
+      "traceAuthorized": false
+    }
+  ]
+}

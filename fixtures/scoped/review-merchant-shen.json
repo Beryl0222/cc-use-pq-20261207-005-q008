@@ -1,0 +1,26 @@
+{
+  "format": "scoped-review-request-1",
+  "reviewer": "merchant-shen-self",
+  "submittedAt": "2026-12-08T11:02:00+08:00",
+  "decisions": [
+    {
+      "conclusionId": "C-SHEN-MAT",
+      "outcome": "confirm",
+      "reason": "本人材料中货件甲的描述、文案与证书位置均可逐字核对。",
+      "evidence": [
+        "E-01",
+        "E-03",
+        "E-04"
+      ]
+    },
+    {
+      "conclusionId": "C-SHEN-CERT-MATCH",
+      "outcome": "cannot-verify",
+      "reason": "证书编号与姓名对应关系在本人外发版本中被遮蔽，无法仅凭该材料确认对应关系；材质部分由 E-03/E-04 支持。",
+      "evidence": [
+        "E-03",
+        "E-04"
+      ]
+    }
+  ]
+}

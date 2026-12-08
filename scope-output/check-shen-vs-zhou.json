@@ -1,0 +1,61 @@
+{
+  "format": "scoped-credential-check-1",
+  "verdict": "not-applicable",
+  "signatureValid": true,
+  "credentialScope": "merchant-shen",
+  "targetScope": "merchant-zhou",
+  "scopeMatch": false,
+  "boundPackageMatch": false,
+  "targetPackageIntegrity": true,
+  "counts": {
+    "bindingsTotal": 3,
+    "applicable": 0,
+    "notApplicable": 3
+  },
+  "bindings": [
+    {
+      "issuerRefId": "E-01",
+      "fingerprint": "39835616a5945cd2a80519018c8ab095095801eb2b2ce9ee32d4bcfcb8e6f0f9",
+      "conclusionIds": [
+        "C-SHEN-MAT"
+      ],
+      "status": "not-applicable",
+      "reason": "同一规范证据存在，但在目标范围因策略被遮蔽或投影，未作为可用引用发出"
+    },
+    {
+      "issuerRefId": "E-03",
+      "fingerprint": "e58bac41cba2698f9b1c55c02eb3d0b4b4b53c9a94c25bb0dfed71cb7ac34f77",
+      "conclusionIds": [
+        "C-SHEN-MAT",
+        "C-SHEN-CERT-MATCH"
+      ],
+      "status": "not-applicable",
+      "reason": "同一规范证据存在，但在目标范围因策略被遮蔽或投影，未作为可用引用发出"
+    },
+    {
+      "issuerRefId": "E-04",
+      "fingerprint": "b359e8cb0e0ba1076eeda5f6529c1f5dd3d3c9b44a950f4b9907160d2773cbf9",
+      "conclusionIds": [
+        "C-SHEN-MAT",
+        "C-SHEN-CERT-MATCH"
+      ],
+      "status": "not-applicable",
+      "reason": "同一规范证据存在，但在目标范围因策略被遮蔽或投影，未作为可用引用发出"
+    }
+  ],
+  "conclusions": [
+    {
+      "conclusionId": "C-SHEN-MAT",
+      "outcome": "confirm",
+      "targetStatus": "absent",
+      "note": "结论所属件别不在目标接收范围，或结论未进入目标材料"
+    },
+    {
+      "conclusionId": "C-SHEN-CERT-MATCH",
+      "outcome": "cannot-verify",
+      "targetStatus": "absent",
+      "note": "结论所属件别不在目标接收范围，或结论未进入目标材料"
+    }
+  ],
+  "message": "凭据绑定的证据在目标范围均不适用：跨范围重用被拒绝，需按目标范围材料重新提交复核。"
+}

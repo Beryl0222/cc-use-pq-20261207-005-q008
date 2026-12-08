@@ -1,0 +1,116 @@
+{
+  "format": "scoped-derived-material-1",
+  "generatedAt": "2026-12-08T02:40:49.084Z",
+  "evidencePackageId": "EVPQ-20261207-005-008",
+  "caseId": "PQ-20261207-005-008",
+  "title": "质检室范围分发证据包（合成样本：同段两件以姓名区分）",
+  "coordinateUnit": "utf16-code-unit-half-open",
+  "verificationHint": "所有 start/end 均为本派生文本的 UTF-16 半开区间；用证据的 quote 切片或 verify 命令可逐字核对。",
+  "scope": {
+    "scopeId": "merchant-zhou",
+    "title": "【货件乙】商家自查范围（仅货件乙）",
+    "audience": "merchant-owner"
+  },
+  "sources": [
+    {
+      "sourceId": "intake",
+      "version": "intake-20261207-v2",
+      "title": "质检收样登记原文",
+      "text": "质检收样登记单（2026-12-07）\n登记员：【检测人员】\n【货件乙】，联系电话【电话号码】，送检一件：【货件乙】的铂金项链，主石翡翠，配石蓝色蓝宝石，重量7.80克。\n检测人员：【检测人员】\n本批证书编号：【证书编号】。"
+    },
+    {
+      "sourceId": "cert-59",
+      "version": "cert-ngtc-c1",
+      "title": "证书 【证书编号】 原文",
+      "text": "珠宝玉石鉴定证书\n证书编号：【证书编号】\n鉴定结果：铂金项链，主石为翡翠，质量7.80克；配石为蓝色蓝宝石。\n检测人员：【检测人员】；审核：【检测人员】。"
+    },
+    {
+      "sourceId": "recon-note",
+      "version": "recon-v1",
+      "title": "质检批次核对备注",
+      "text": "批次核对备注（2026-12-08，版本 recon-v1）\n【证书编号】 与“【货件乙】的铂金项链”为同一件，重量7.80克一致。"
+    }
+  ],
+  "items": [
+    {
+      "code": "I-2",
+      "alias": "货件乙",
+      "attributes": {
+        "partDescription": "铂金项链",
+        "material": "翡翠",
+        "weightText": "7.80克",
+        "weightMg": 7800
+      },
+      "evidenceRefs": [
+        "E-02",
+        "E-05"
+      ]
+    }
+  ],
+  "relations": [],
+  "evidence": [
+    {
+      "refId": "E-02",
+      "sourceId": "intake",
+      "start": 53,
+      "end": 84,
+      "quote": "【货件乙】的铂金项链，主石翡翠，配石蓝色蓝宝石，重量7.80克",
+      "role": "item-description",
+      "itemCode": "I-2",
+      "fingerprint": "d2e72ffb58641159391c32af7f401c0f12cb55a81032b0f5dd0d4805fd60935c"
+    },
+    {
+      "refId": "E-05",
+      "sourceId": "cert-59",
+      "start": 31,
+      "end": 53,
+      "quote": "主石为翡翠，质量7.80克；配石为蓝色蓝宝石",
+      "role": "material-measure",
+      "itemCode": "I-2",
+      "fingerprint": "ac4bb14e229250e77ae8119a2fa9e5ddb90e756b9d3490dd823354f155d65c8c"
+    }
+  ],
+  "conclusions": [
+    {
+      "conclusionId": "C-ZHOU-MAT",
+      "itemCode": "I-2",
+      "alias": "货件乙",
+      "kind": "material-weight",
+      "statement": "【货件乙】的铂金项链主石为翡翠，重量7.80克，收样登记与证书一致。",
+      "status": "verifiable",
+      "verdict": "supported",
+      "evidence": [
+        "E-02",
+        "E-05"
+      ]
+    },
+    {
+      "conclusionId": "C-ZHOU-CERT-MATCH",
+      "itemCode": "I-2",
+      "alias": "货件乙",
+      "kind": "identity-correspondence",
+      "statement": "证书 【证书编号】 与【货件乙】送检的铂金项链为同一件，且主石材质均为翡翠。",
+      "status": "verifiable",
+      "verdict": "supported",
+      "evidence": [
+        "E-02",
+        "E-05"
+      ]
+    },
+    {
+      "conclusionId": "C-LINK-59",
+      "itemCode": "I-2",
+      "alias": "货件乙",
+      "kind": "identity-link-only",
+      "statement": "核对确认：【证书编号】 就是【货件乙】名下那条铂金项链的证书。",
+      "status": "blocked",
+      "blocked": {
+        "reasonCode": "sole-basis-hidden",
+        "message": "支持该结论的唯一鉴定依据在当前接收范围被遮蔽或不可见；外发材料不下确定结论，也不提供空引用。",
+        "withheldCount": 1
+      }
+    }
+  ],
+  "packageId": "DP-merchant-zhou-69908eb43b83",
+  "packageDigest": "655b8169bce42e4449a277d833e1d1f0f9db72b4612ee5e6af64e0dd65e78ded"
+}

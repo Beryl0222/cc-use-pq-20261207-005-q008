@@ -1,0 +1,20 @@
+{
+  "ok": true,
+  "mode": "ref-trace",
+  "authorized": true,
+  "scope": "cs",
+  "refId": "E-06",
+  "canonicalEvidenceId": "EV-RECON-58",
+  "itemId": "ITEM-SHEN-RING",
+  "role": "identity-link",
+  "fingerprint": "90524922b2c17642c9be1c268d848b3a1ab4f127ac4299795e7a838c73b89708",
+  "origin": {
+    "sourceId": "recon-note",
+    "version": "recon-v1",
+    "start": 37,
+    "end": 85,
+    "originalText": "NGTC-20261207-0058 与登记中“沈玉珍的金镶玉戒指”为同一件，重量3.26克一致"
+  },
+  "emitted": false,
+  "withheldReason": "在该范围未作为可用引用发出"
+}

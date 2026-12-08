@@ -1,0 +1,93 @@
+{
+  "format": "scoped-credential-check-1",
+  "verdict": "partial",
+  "signatureValid": true,
+  "credentialScope": "cs",
+  "targetScope": "merchant-shen",
+  "scopeMatch": false,
+  "boundPackageMatch": false,
+  "targetPackageIntegrity": true,
+  "counts": {
+    "bindingsTotal": 5,
+    "applicable": 3,
+    "notApplicable": 2
+  },
+  "bindings": [
+    {
+      "issuerRefId": "E-01",
+      "fingerprint": "39835616a5945cd2a80519018c8ab095095801eb2b2ce9ee32d4bcfcb8e6f0f9",
+      "conclusionIds": [
+        "C-SHEN-MAT"
+      ],
+      "status": "applicable",
+      "targetRefId": "E-01"
+    },
+    {
+      "issuerRefId": "E-03",
+      "fingerprint": "e58bac41cba2698f9b1c55c02eb3d0b4b4b53c9a94c25bb0dfed71cb7ac34f77",
+      "conclusionIds": [
+        "C-SHEN-MAT",
+        "C-SHEN-CERT-MATCH"
+      ],
+      "status": "applicable",
+      "targetRefId": "E-03"
+    },
+    {
+      "issuerRefId": "E-04",
+      "fingerprint": "b359e8cb0e0ba1076eeda5f6529c1f5dd3d3c9b44a950f4b9907160d2773cbf9",
+      "conclusionIds": [
+        "C-SHEN-MAT",
+        "C-SHEN-CERT-MATCH"
+      ],
+      "status": "applicable",
+      "targetRefId": "E-04"
+    },
+    {
+      "issuerRefId": "E-02",
+      "fingerprint": "d2e72ffb58641159391c32af7f401c0f12cb55a81032b0f5dd0d4805fd60935c",
+      "conclusionIds": [
+        "C-ZHOU-MAT",
+        "C-ZHOU-CERT-MATCH"
+      ],
+      "status": "not-applicable",
+      "reason": "同一规范证据存在，但在目标范围因策略被遮蔽或投影，未作为可用引用发出"
+    },
+    {
+      "issuerRefId": "E-05",
+      "fingerprint": "ac4bb14e229250e77ae8119a2fa9e5ddb90e756b9d3490dd823354f155d65c8c",
+      "conclusionIds": [
+        "C-ZHOU-MAT",
+        "C-ZHOU-CERT-MATCH"
+      ],
+      "status": "not-applicable",
+      "reason": "同一规范证据存在，但在目标范围因策略被遮蔽或投影，未作为可用引用发出"
+    }
+  ],
+  "conclusions": [
+    {
+      "conclusionId": "C-SHEN-MAT",
+      "outcome": "confirm",
+      "targetStatus": "verifiable",
+      "note": "结论在目标范围仍有可用引用"
+    },
+    {
+      "conclusionId": "C-ZHOU-MAT",
+      "outcome": "confirm",
+      "targetStatus": "absent",
+      "note": "结论所属件别不在目标接收范围，或结论未进入目标材料"
+    },
+    {
+      "conclusionId": "C-SHEN-CERT-MATCH",
+      "outcome": "confirm",
+      "targetStatus": "verifiable",
+      "note": "结论在目标范围仍有可用引用"
+    },
+    {
+      "conclusionId": "C-ZHOU-CERT-MATCH",
+      "outcome": "confirm",
+      "targetStatus": "absent",
+      "note": "结论所属件别不在目标接收范围，或结论未进入目标材料"
+    }
+  ],
+  "message": "凭据仅部分证据在目标范围适用；不适用的绑定不得在新范围内作为核对依据。"
+}
